@@ -1,0 +1,2 @@
+# cryscord-server
+CrysCord сервер
